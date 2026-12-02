@@ -1,25 +1,59 @@
 img{
     width: 350px;
+    border: 5px groove #000;
+    border-radius: 15px;
 }
 
 body{
     text-align: center;
-    font-family: 'Arial';
-    background-color: rgb(255, 255, 255);
-    color: rgb(255, 102, 0);
+    font-family:  sans-serif;
+    background-color: #c5140a;
+    color: #000;
 }
 
 h1{
+    font-family:sans-serif;
+    font-weight: bold;
     font-size: 50px;
     margin-bottom: 0px;
-    margin-top: 30px;
+}
+h2{
+    font-weight: normal;
 }
 
-p{
-    font-size: 30px;
+#description{
+    margin-top: -05px;
+    font-size: 28px;
 }
 
 a{
     padding: 20px;
     background-color: red;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 50px;
+}
+
+.lyrics{
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+    margin-bottom: 70px;
+    align-items: center;
+}
+
+.lyrics h1{
+    font-family: cursive;
+    font-size: 60px;
+}
+#lyrics{
+    font-family: cursive;
+    font-size: 24px;
+    text-align: left;
 }
